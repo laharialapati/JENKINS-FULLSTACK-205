@@ -7,7 +7,7 @@ pipeline {
         stage('Build Frontend') {
             steps {
                 dir('STUDENTAPI-REACT') {
-                    bat 'npm install'//bat= batch file
+                    bat 'npm install'
                     bat 'npm run build'
                 }
             }
